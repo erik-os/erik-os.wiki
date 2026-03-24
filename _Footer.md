@@ -1,0 +1,1 @@
+Here you can see any news for ErikOS, and get to know how to update.
