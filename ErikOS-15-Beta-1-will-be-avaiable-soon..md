@@ -1,0 +1,1 @@
+You now can try our fist beta from ErikOS, but i dont really recomend installing beta software.
