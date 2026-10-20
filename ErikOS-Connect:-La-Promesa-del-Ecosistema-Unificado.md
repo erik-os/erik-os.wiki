@@ -1,4 +1,4 @@
-# ErikOS Connect: La Promesa del Ecosistema Unificado
+
 
 **ErikOS 14** no nace simplemente como otra distribución de Linux con una interfaz bonita. Nace con la ambición de resolver la fragmentación que sufren los usuarios que no pertenecen al ecosistema cerrado de Apple.
 
